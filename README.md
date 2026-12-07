@@ -8,7 +8,8 @@ Source for [systemverification.org](https://systemverification.org), home of the
 
 | File | Purpose |
 |---|---|
-| `index.html` | The manifesto site (single static page) |
+| `index.html` | The manifesto site |
+| `events.html` | Events: upcoming and past sessions |
 | `SVE_Manifesto_v1_0.pdf` | PDF version of the manifesto |
 | `SIGNATORIES.md` | People who support the manifesto |
 | `CONTRIBUTING.md` | How to sign and propose changes |
